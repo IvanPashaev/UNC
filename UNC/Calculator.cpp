@@ -25,11 +25,11 @@ int calculator()
     {
         std::cout << a1-a2<< std::endl;
     }
-    else if (oper == "*")
+    else if (oper == "*"|| oper == "x")
     {
         std::cout << a1 * a2 << std::endl;
     }
-    else if (oper == "/")
+    else if (oper == "/"|| oper == ":")
     {
         std::cout << a1 / a2 << std::endl;
     }
