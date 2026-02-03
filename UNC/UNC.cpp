@@ -1,6 +1,7 @@
 ﻿// UNC.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
 //
 #include "Calculator.h"
+#include "editf.h"
 #include <iostream>
 
 int main()
@@ -11,14 +12,19 @@ int main()
     std::cout << "please select tool" << std::endl;
     std::cout << std::endl;
     std::cout << "1 - calculator" << std::endl;
-    std::cout << "2 - in development"<< std::endl;
+    std::cout << "2 - text file editor"<< std::endl;
 
     std::cin >> select;
 
     if (select == 1)
     {
         calculator();
-    };
+    }
+    else if (select == 2)
+    {
+        //editf();
+        std::cout << "in development";
+    }
 }
 
 // Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
